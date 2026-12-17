@@ -1,6 +1,6 @@
 {
   "name": "@tummycrypt/tinyland-activitypub",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "ActivityPub federation system for Tinyland",
   "type": "module",
@@ -32,6 +32,14 @@
     "./ui": {
       "types": "./dist/ui/index.d.ts",
       "import": "./dist/ui/index.js"
+    },
+    "./public-path": {
+      "types": "./dist/public-path.d.ts",
+      "import": "./dist/public-path.js"
+    },
+    "./wire": {
+      "types": "./dist/wire/index.d.ts",
+      "import": "./dist/wire/index.js"
     },
     "./offer-builder": {
       "types": "./dist/offer-builder/index.d.ts",

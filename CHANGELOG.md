@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.0 - 2026-12-17
+
+The [organization wire adapter](docs/organization-wire.md) adds the `./wire`
+subpath. A host can project public notices, withdraw them and sign requests
+with its own key service. The `./public-path` export supplies the raw
+public route rule and inbox content type check. Existing actor and audience
+settings stay unchanged.
+
 ## 1.0.0 — 2026-10-14
 
 Major release under rulings RU1, RU5, RU10 and RU13 (estate stack uplift),
