@@ -244,7 +244,7 @@
     "@@aspect_rules_js+//npm:extensions.bzl%pnpm": {
       "general": {
         "bzlTransitiveDigest": "dh1YSf7F+iaE4OxFsB+zd1OG+M3yPulQ7+8xaOvdX6M=",
-        "usagesDigest": "iMzUs1AbY0KqrhrlBe2aSnbXzCIrJ9QVG90XEuu22aE=",
+        "usagesDigest": "M2/fGrxba9RRvfj8capZKwuBOpAnFFxRtcmX3ZqWHIs=",
         "recordedInputs": [
           "REPO_MAPPING:aspect_bazel_lib+,bazel_lib bazel_lib+",
           "REPO_MAPPING:aspect_bazel_lib+,bazel_skylib bazel_skylib+",
@@ -428,7 +428,7 @@
     "@@rules_nodejs+//nodejs:extensions.bzl%node": {
       "general": {
         "bzlTransitiveDigest": "4pUxCNc22K4I+6+4Nxu52Hur12tFRfa1JMsN5mdDv60=",
-        "usagesDigest": "STk7GYUX2iWDUQeyxs45Vj4gyx9MZDzyu9S8OxrGrfw=",
+        "usagesDigest": "8EqiaLC/D1DFEStmSzxqTNpdEAblLJs/WwHbMXa6Oho=",
         "recordedInputs": [],
         "generatedRepoSpecs": {
           "nodejs_linux_amd64": {
